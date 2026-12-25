@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>IA ArsevasGPT </title>
+  </head>
+  <body>
+<button class="menu">
+  <span></span>
+  <span></span>
+</button> 
+<div class="interface">
+  <div class="bah">
+  <a href="/politique_utilisation">politique d'utilisation</a> <br>
+  <a href="/qui_sommes_nous">qui sommes-nous ?</a>
+  </div>
+  <button class="fermer">×</button>
+</div>
+<div id="accueil">
+<h1> Bienvenue sur ArsevasGPT</h1> 
+<h2 class="v">version 1.0</h2>
+<img src="https://i.postimg.cc/qqZ0Bd38/lv-0-20261026152812.jpg">
+    <h2 class="q">Sur quoi travaillez-vous ?</h2>
+</div>
+    <div id="chat"></div>
+<div class="barre-de-recherche">
+  <input class="barre" type="text" placeholder="Demander à ArsevasGPT">
+  <button class="fleche" onclick="envoyer()">↑</button>
+</div>
+    <button class="vide"> </button>
+    <p class="politique">Nous rappelons que notre intelligence artificielle peut refuser de répondre à des demandes si elles ne sont pas conformes à notre politique d'utilisation (disponible dans le menu en haut à gauche).</p>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="./script.js"></script>
+  </body>
+</html>
